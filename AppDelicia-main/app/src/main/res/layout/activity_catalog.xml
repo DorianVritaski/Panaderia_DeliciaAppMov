@@ -1,0 +1,46 @@
+<!-- En activity_catalog.xml -->
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.catalog.CatalogActivity">
+
+    <!-- AppBarLayout para contener la Toolbar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayoutCatalog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+        <!-- O un tema de Material Components: @style/ThemeOverlay.MaterialComponents.Dark.ActionBar -->
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbarCatalog"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary" />
+        <!-- app:popupTheme="@style/ThemeOverlay.AppCompat.Light" -->
+        <!-- O un tema de Material Components: app:popupTheme="@style/ThemeOverlay.MaterialComponents.Light" -->
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Tu RecyclerView ahora debería estar anclado debajo del AppBarLayout -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvProducts"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <!-- El layout_behavior es clave para que el RecyclerView sepa que debe scrollear debajo de la AppBar -->
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabCart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:src="@drawable/ic_shopping_cart" />
+    <!-- android:contentDescription="@string/view_shopping_cart" -->
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+

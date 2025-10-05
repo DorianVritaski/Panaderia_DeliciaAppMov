@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_view_cart"
+        android:title="Ver Carrito"
+        android:icon="@drawable/ic_shopping_cart" /> <!-- Necesitarás un ícono ic_shopping_cart -->
+    <!-- app:showAsAction="ifRoom" -->
+
+    <item
+        android:id="@+id/action_profile"
+        android:title="Mi Perfil"
+        android:icon="@drawable/ic_person" /> <!-- Necesitarás un ícono ic_person -->
+    <!-- app:showAsAction="ifRoom" -->
+
+    <!-- Puedes añadir más ítems aquí si es necesario para el catálogo -->
+
+</menu>
